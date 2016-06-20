@@ -10,7 +10,7 @@ These items are for next release, due 11 july 2016
 
 #### short term
 
-* GUI: see [WebGUI](https://github.com/armadito/armadito-av/wiki/WebGUI)
+* GUI: see [[WebGUI]]
 * update bases with signed content
 * setup a bases server
 * reimplement quarantine on linux
