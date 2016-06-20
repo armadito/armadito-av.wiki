@@ -12,6 +12,8 @@ You must subscribe to the list before posting.
 
 Armadito project has a IRC channel on irc.freenode.net: #armadito
 
+You can join either using an IRC client or the webchat http://webchat.freenode.net/
+
 ## twitter
 
 You can follow [ArmaditoAV](https://twitter.com/armaditoav ) on twitter.
