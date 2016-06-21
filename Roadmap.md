@@ -18,6 +18,7 @@ These items are for next release, due 11 july 2016
 * libcore : change architecture w.r.t. builtin modules
 * remove glib dependency
 * scan archives
+* GLPI integration with fusioninventory agent
 
 #### medium term
  
