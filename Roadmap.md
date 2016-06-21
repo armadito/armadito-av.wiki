@@ -20,7 +20,6 @@ These items are for next release, due 11 july 2016
 * remove glib dependency
 * scan archives
 * Fix memory leaks in each modules by using valgrind
-* Fix anything based on community remarks
 
 #### medium term
  
