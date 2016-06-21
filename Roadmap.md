@@ -11,7 +11,7 @@ These items are for next release, due 11 july 2016
 #### short term
 
 * GUI: see [[WebGUI]]
-* update bases with signed content
+* databases update with signed content
 * setup a databases server
 * reimplement quarantine on linux
 * GUI : journal, display and modify configuration
