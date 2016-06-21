@@ -2,7 +2,7 @@
 
 * [[Roadmap]]
 
-   - Next releases
+   - next releases
    - short term
    - planned stuff
 
