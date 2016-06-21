@@ -1,12 +1,16 @@
-## Welcome to the armadito-av wiki!
+## Armadito Antivirus Wiki
 
 * [[Roadmap]]
 
-    next releases, short term, planned stuff...
+   - Next releases
+   - short term
+   - planned stuff
 
 * [[Community]]
 
-    irc, mail, twitter...
+   - irc
+   - mail
+   - twitter
 
 
 
