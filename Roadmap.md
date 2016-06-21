@@ -13,14 +13,14 @@ These items are for next release, due 11 july 2016
 * GUI: see [[WebGUI]]
 * GLPI integration with fusioninventory agent
 * databases update with signed content
-* setup a databases server
+* setup a databases server for distribution
 * reimplement quarantine on linux
 * GUI : journal, display and modify configuration
 * libcore : change architecture w.r.t. builtin modules
 * remove glib dependency
 * scan archives
 * Fix memory leaks in each modules by using valgrind
-* Fix code according to community remarks
+* Fix anything based on community remarks
 
 #### medium term
  
