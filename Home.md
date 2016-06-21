@@ -3,7 +3,7 @@
 * [[Roadmap]]
 
    - next releases
-   - short term
+   - very short term, short term, medium term, long term
    - planned stuff
 
 * [[Community]]
