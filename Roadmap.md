@@ -28,7 +28,7 @@ These items are for next release, due 11 july 2016
 * reduce memory footprint
 
 #### long term
-* Add module notation tools based on performances and results
+* Add module notation tools focusing on performances and results
 * Add a module specialized on .net malware detection
 * Add a module specialized on Android malwares detection
 * Add any other experimental analysis tool as a possible module
