@@ -30,6 +30,7 @@ These items are for next release, due 11 july 2016
 #### long term
 * Add a module specialized on .net malware detection
 * Add a module specialized on Android malwares detection
+* Add any other experimental analysis tool as a possible module
 * ...
 
 
