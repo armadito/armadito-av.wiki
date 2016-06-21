@@ -24,4 +24,6 @@ These items are for next release, due 11 july 2016
 * module H1: full rewriting from scratch
 * YARA : add a YARA module, compare with clamav
 * improve architecture w.r.t. privileges ("no scan as root")
+* reduce memory footprint
+
 
