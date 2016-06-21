@@ -27,4 +27,9 @@ These items are for next release, due 11 july 2016
 * improve architecture w.r.t. privileges ("no scan as root")
 * reduce memory footprint
 
+#### long term
+* Add a module specialized on .net malware detection
+* Add a module specialized on Android Malware detection
+* ...
+
 
