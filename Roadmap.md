@@ -4,7 +4,7 @@
 
 These items are for next release, due 11 july 2016
 
-* recompile windows dependencies in Debug and Release configuration and generate a new zip
+* Build windows dependencies in Debug and Release configuration and generate a new zip
 * Windows/VisualStudio: compile modules separately from the main solution
 * Windows: create a single installer
 
