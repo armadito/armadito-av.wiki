@@ -12,7 +12,7 @@ These items are for next release, due 11 july 2016
 
 * GUI: see [[WebGUI]]
 * update bases with signed content
-* setup a bases server
+* setup a databases server
 * reimplement quarantine on linux
 * GUI : journal, display and modify configuration
 * libcore : change architecture w.r.t. builtin modules
