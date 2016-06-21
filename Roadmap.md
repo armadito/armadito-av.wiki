@@ -21,7 +21,7 @@ These items are for next release, due 11 july 2016
 
 #### medium term
  
-* module H1: false positives, memory leaks (?), improve code quality
+* module H1: full rewriting from scratch
 * YARA : add a YARA module, compare with clamav
 * improve architecture w.r.t. privileges ("no scan as root")
 
