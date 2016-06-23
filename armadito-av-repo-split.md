@@ -34,4 +34,9 @@ First create github repo for:
 
 Split the history using git subtree http://stackoverflow.com/questions/359424/detachmove-subdirectory-into-separate-git-repository/17864475#17864475 or https://help.github.com/articles/splitting-a-subfolder-out-into-a-new-repository/ (must check which method is the right one)
 
-Move Visual Studio project to the repo they belong to
+Visual studio:
+* move Visual Studio project to the repo they belong to (i.e. moduleH1 to armadito-module-h1/build/windows)
+* create a separate solution for each module
+* this solution locates the .h and the .lib in the armadito-av directory which must be at a fixed path relative to the module solution
+
+
