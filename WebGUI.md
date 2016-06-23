@@ -7,7 +7,9 @@ NW.js, though promising, shows important drawbacks w.r.t. packaging and memory u
 * packaging for Linux seems almost infeasible yet. NW.js proposed way is simply to pack NW.js binaries with application files. NW.js is not packaged for Linux and will probably not be.
 * running the application just to get a desktop notification area (aka systray) icon requires approximately 100M memory (may be less, but probably not less than 40M)
 
-The proposed solution is to move to a 100% web GUI:
+## The proposed solution
+
+is to move to a 100% web GUI:
 
 * no more NW.js neither node.js
 * a minimalist http server in the service/daemon
