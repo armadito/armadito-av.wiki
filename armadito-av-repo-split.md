@@ -11,6 +11,7 @@ Split the armadito-av repository into:
 * armadito-module-h1 for the H1 module (yet modules/moduleH1)
 * armadito-module-clamav for the clamav module (yet modules/clamav)
 * armadito-gui for the gui (yet gui/)
+* armadito-windows-driver for the driver (yet windows-driver/)
 
 Pros:
 
