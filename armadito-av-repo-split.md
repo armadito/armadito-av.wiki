@@ -38,12 +38,20 @@ Split the history using git subtree http://stackoverflow.com/questions/359424/de
 * recompile moduleH1 in this new architecture
 * make separate scripts for windows dependencies .zip generation (one for core/, one for clamav/)
 
-Once moduleH1 and moduleClamav are moved, push to github:
+### linux
+
+Nothing to do for linux, it works already like this.
+
+### github
+
+Once moduleH1 and moduleClamav are moved, push to github the splited repos:
 
 * armadito-gui
 * armadito-module-h1
 * armadito-module-clamav
 * armadito-windows-driver
+
+The current repo (armadito-av) will keep its history a priori (to be checked)
 
 
 
