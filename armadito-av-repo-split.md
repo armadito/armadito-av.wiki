@@ -34,8 +34,7 @@ In fact right command is:
     git clone github.com:armadito/armadito-av armadito-mod-h1
     cd armadito-mod-h1
     git filter-branch --subdirectory-filter modules/moduleH1 -- --all
-    git remote remove origin
-    git remote add github.com:armadito/armadito-mod-h1
+    git remote set-url origin github.com:armadito/armadito-mod-h1
     git push -u origin DEV
 
 ### windows
