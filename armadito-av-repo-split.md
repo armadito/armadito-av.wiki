@@ -31,6 +31,8 @@ Split the history using git subtree http://stackoverflow.com/questions/359424/de
 
 In fact right command is:
 
+    git clone github.com:armadito/armadito-av armadito-mod-h1
+    cd armadito-mod-h1
     git filter-branch --subdirectory-filter modules/moduleH1 -- --all
 
 ### windows
