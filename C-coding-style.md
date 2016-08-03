@@ -1,4 +1,6 @@
-This page describes the coding style for the armadito antivirus.
+This page describes the C coding style for the armadito antivirus.
+
+**Note** that at the moment, not all C code in armadito is compliant with this coding style. This is currently being fixed.
 
 Armadito coding style is fully inspired by the [Linux kernel coding style](https://www.kernel.org/doc/Documentation/CodingStyle).
 
@@ -53,3 +55,21 @@ Do NOT use typedefs for structures and pointers!
 		int bar;
 	} FOO, *PFOO;
 
+typedefs may improve readability for pointers to functions, as in:
+
+	typedef int (*request_cb_t)(struct request *req, void *data);
+
+## functions
+
+Functions MUST be short and fit into one screen (80 colums x 24 lines).
+
+If a function is too long, it must be broken into smaller pieces.
+
+Number of local variables should not exceed 5-10.
+
+## commenting
+
+Do NOT over-comment your code, as in:
+
+	/* we allocate the buffer */
+	buffer = malloc(BUFFER_SIZE);
