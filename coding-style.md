@@ -26,3 +26,30 @@ except for functions:
 	{
 		body of function
 	}
+
+Use a space:
+* after keywords if, switch, case, for, do, while
+* around most binary and ternary operators
+
+Do not use a space:
+* after sizeof
+* between function and opening parenthesis
+* between '*' and the variable name when declaring pointers
+* after unary operators
+
+## naming
+
+Do NOT use the so-called Hungarian notation (encoding the type into the name).
+
+Use underscore, not camel-case
+
+Use descriptive names for exported functions.
+
+## typedefs
+
+Do NOT use typedefs for structures and pointers!
+
+	typedef struct _FOO {
+		int bar;
+	} FOO, *PFOO;
+
