@@ -14,7 +14,7 @@ is to move to a 100% web GUI:
 * no more NW.js neither node.js
 * a minimalist http server in the service/daemon
 * a REST API for the GUI, that may be used as well for other goals
-* a minimalist application in C for the desktop notification area icon (aka systray)
+* a minimalist application for the desktop notification area icon (aka systray) that is always launched
 
 Pros:
 
@@ -30,3 +30,19 @@ Cons:
 
 A first POC using [libmicrohttpd](https://www.gnu.org/software/libmicrohttpd/) is under implementation.
 
+## the "minimalist" application
+
+This application does the following:
+
+* show notifications, such as "real-time protection has blocked a file" or "the virus base has been reloaded"
+* show the state of the antivirus (up-to-date, real-time protection state...)
+* allow user to stop temporarily the real-time protection
+* allow user to launch a scan (not 100% sure it's a good idea)
+
+It is implemented using platform native API. No portability of the code is intended.
+
+It uses the antivirus REST API to query the antivirus for its status & other actions.
+
+It can be implemented in C or Perl (on linux).
+
+A first Linux version of this minimal application can be found in branch [deprecated_qt_gui](https://github.com/armadito/armadito-av/tree/deprecated_qt_gui/gui), including both a Qt and a GTK version.
