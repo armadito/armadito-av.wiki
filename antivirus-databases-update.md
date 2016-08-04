@@ -35,7 +35,7 @@ An extra layer is added by the fact that the overall process must apply to windo
 Possible choices:
 
 * gpg, that runs on windows and linux, but this adds another dependency
-* openssl on linux, native crypto on windows, both can share the same keys
+* openssl on linux, native crypto on windows, both can share the same keys (see https://raymii.org/s/tutorials/Sign_and_verify_text_files_to_public_keys_via_the_OpenSSL_Command_Line.html)
 
 ## current implementation
 
