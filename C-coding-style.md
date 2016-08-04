@@ -49,11 +49,13 @@ Use descriptive names for exported functions.
 
 ## typedefs
 
-Do NOT use typedefs for structures and pointers!
+Do NOT use typedefs for structures and pointers, as in:
 
 	typedef struct _FOO {
 		int bar;
 	} FOO, *PFOO;
+
+(refer to Linux kernel coding style mentioned above for explanations)
 
 typedefs may improve readability for pointers to functions, as in:
 
