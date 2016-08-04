@@ -1,3 +1,0 @@
-page deletion
-
-with change
