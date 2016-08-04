@@ -45,4 +45,4 @@ It uses the antivirus REST API to query the antivirus for its status & other act
 
 It can be implemented in C or Perl (on linux).
 
-A first Linux version of this minimal application can be found in branch [deprecated/qt_gui](https://github.com/armadito/armadito-av/tree/deprecated_qt_gui/gui), including both a Qt and a GTK version.
+A first Linux version of this minimal application can be found in branch [deprecated/qt_gui](https://github.com/armadito/armadito-av/tree/deprecated/qt_gui/gui), including both a Qt and a GTK version.
