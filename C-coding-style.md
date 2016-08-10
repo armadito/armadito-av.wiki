@@ -75,3 +75,15 @@ Do NOT over-comment your code, as in:
 
 	/* we allocate the buffer */
 	buffer = malloc(BUFFER_SIZE);
+
+## initialization of local variables
+
+Initialize local variables ONLY when it is needed by the code logic, and do NOT over-initialize local variables, as in:
+
+	int len = 0;
+	struct a6o_conf *conf = NULL;
+	
+	len = strnlen(quarantine_dir, MAX_PATH);
+	conf = a6o_get_conf(NULL);
+
+Initialization is useless because the assignment to the variables always takes place. Consequently, it is very likely that the initialization is thrown out by the compiler.
