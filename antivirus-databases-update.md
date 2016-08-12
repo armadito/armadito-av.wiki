@@ -1,6 +1,6 @@
 ## the problem
 
-Analysis modules (clamav, H1, and soon YARA) need to have their "signatures" or  "rules" or whatever bases updated at a variable rate.
+Analysis modules (clamav, H1, and YARA) need to have their "signatures" or  "rules" or whatever bases updated at a variable rate.
 
 Some issues: 
 
