@@ -22,6 +22,23 @@ Event types are currently (not limitated):
 * on-demand scan started/finished
 * quarantine in/out
 
+## event base class
+
+* event_date(timestamp): when the event was generated
+* message(string): event specific message
+
+## event classes
+
+### detection event
+
+* path(string): the file path
+* virus(string): 
+* context(enum real-time, on-demand): the context in which detection occured
+* scan_status(enum undecided clean ignored suspicious white_listed malware ...): the file scan status
+* module_name(string): the module that generated the detection
+* module_report(string): the module report, usually a virus name
+
+
 ## event persistence
 
 sqlite?
