@@ -28,3 +28,8 @@ sqlite?
 
 ## event in rest api
 
+Events can be easily converted into JSON and sent to clients.
+
+Same problem as for scan: events are asynchronous, there is no way for the server to push events to the clients apart Comet like stuff (see http://www.ibm.com/developerworks/library/wa-reverseajax1/)
+
+
