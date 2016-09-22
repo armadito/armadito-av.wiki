@@ -1,5 +1,11 @@
 ## goal
 
+Current situation:
+
+* no journal (despite the fact that the tab is present in the UI)
+* alerts work, but badly implemented (old XML format) and is not extensible
+* notification for the GUI is no longer working
+
 * provide an event management layer that can be used for both the gui and the agents
 * unify antivirus internal events
 * make events persistent
@@ -12,6 +18,7 @@ Event types are currently (not limitated):
 * bases update
 * real-time protection enabled/disabled
 * on-demand scan started/finished
+* quarantine in/out
 
 ## event persistence
 
