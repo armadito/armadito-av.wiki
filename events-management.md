@@ -12,3 +12,10 @@ Event types are currently (not limitated):
 * bases update
 * real-time protection enabled/disabled
 * on-demand scan started/finished
+
+## event persistence
+
+sqlite?
+
+## event in rest api
+
