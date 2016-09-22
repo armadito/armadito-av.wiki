@@ -32,7 +32,6 @@ Event types are currently (not limitated):
 ### detection event
 
 * path(string): the file path
-* virus(string): 
 * context(enum real-time, on-demand): the context in which detection occured
 * scan_status(enum undecided clean ignored suspicious white_listed malware ...): the file scan status
 * module_name(string): the module that generated the detection
