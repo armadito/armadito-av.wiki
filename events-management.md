@@ -6,6 +6,8 @@ Current situation:
 * alerts work, but badly implemented (old XML format) and is not extensible
 * notification for the GUI is no longer working
 
+Goals are:
+
 * provide an event management layer that can be used for both the gui and the agents
 * unify antivirus internal events
 * make events persistent
