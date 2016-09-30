@@ -41,6 +41,14 @@ This describes the event subclasses.
 * module_name(string): the module that generated the detection
 * module_report(string): the module report, usually a virus name
 
+### on-demand scan event
+
+* start_date(datetime): the time at which the on-demand scan was started
+* duration(datetime): the duration of the scan
+* path(string): the root path of the scan
+* status(enum in_progress, canceled, completed): status of the scan
+* progress(int): the current progress of the scan
+
 
 ## event persistence
 
