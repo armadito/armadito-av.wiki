@@ -64,10 +64,21 @@ Note: this event is not persistent
 
 Note: only generated when protection changes
 
+### bases update
+
+TBW
+
+### quarantine
+
+TBW
+
 ## event persistence
 
 Events are made persistent in a sqlite database.
 
+### database schema
+
+### database purge
 
 ## event in rest api
 
