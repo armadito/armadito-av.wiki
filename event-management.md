@@ -4,13 +4,14 @@ Current situation:
 
 * no journal (despite the fact that the tab is present in the UI)
 * alerts work, but badly implemented (old XML format) and is not extensible
-* notification for the GUI is no longer working
+* no other event types than alerts (for instance bases update...)
+* notification for the GUI is not working on linux
 
 Goals are:
 
 * provide an event management layer that can be used for both the gui and the agents
-* unify antivirus internal events
-* make events persistent
+* unify antivirus internal events (detection, on-demand, quarantine, bases, others...)
+* make events persistent: mandatory because the antivirus can crash, the agents may be not present all the time etc
 
 ## event types
 
@@ -26,8 +27,11 @@ Event types are currently (not limitated):
 
 * event_date(timestamp): when the event was generated
 * message(string): event specific message
+* event_id(string or long int): a unique id for event
 
 ## event classes
+
+This describes the event subclasses.
 
 ### detection event
 
