@@ -27,7 +27,7 @@ Event types are currently (not limitated):
 
 * event_date(timestamp): when the event was generated
 * message(string): event specific message
-* event_id(string or long int): a unique id for event
+* event_id(string or int): a unique id for event
 
 ## event classes
 
@@ -39,6 +39,7 @@ both real-time and on-demand
 
 * path(string): the file path
 * context(enum real-time, on-demand): the context in which detection occured
+* on_demand_id(string or int): the id of the on-demand scan which triggered this detection if context is on-demand
 * scan_status(enum undecided clean ignored suspicious white_listed malware ...): the file scan status
 * module_name(string): the module that generated the detection
 * module_report(string): the module report, usually a virus name
@@ -49,7 +50,6 @@ both real-time and on-demand
 * duration(datetime): the duration of the scan
 * path(string): the root path of the scan
 * status(enum in_progress, canceled, completed): status of the scan
-* progress(int): the current progress of the scan
 
 ### on-demand progress event
 
