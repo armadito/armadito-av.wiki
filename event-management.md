@@ -46,8 +46,8 @@ both real-time and on-demand
 
 ### on-demand scan event
 
-* start_date(datetime): the time at which the on-demand scan was started
-* duration(datetime): the duration of the scan
+* start_date(timestamp): the time at which the on-demand scan was started
+* duration(timestamp): the duration of the scan
 * path(string): the root path of the scan
 * status(enum in_progress, canceled, completed): status of the scan
 
