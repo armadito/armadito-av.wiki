@@ -78,6 +78,8 @@ Events are made persistent in a sqlite database.
 
 ### database schema
 
+The inheritance (event base class and event classes) is made with a single table and a discriminator field (a small int). 
+
 ### database purge
 
 ## event in rest api
