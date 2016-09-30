@@ -17,10 +17,10 @@ Goals are:
 
 Event types are currently (not limitated):
 
-* detection event (both real-time and on-demand)
+* detection
+* on-demand scan
+* real-time protection
 * bases update
-* real-time protection enabled/disabled
-* on-demand scan started/finished
 * quarantine in/out
 
 ## event base class
@@ -34,6 +34,8 @@ Event types are currently (not limitated):
 This describes the event subclasses.
 
 ### detection event
+
+both real-time and on-demand
 
 * path(string): the file path
 * context(enum real-time, on-demand): the context in which detection occured
@@ -49,10 +51,23 @@ This describes the event subclasses.
 * status(enum in_progress, canceled, completed): status of the scan
 * progress(int): the current progress of the scan
 
+### on-demand progress event
+
+* scan_id(long int, pointer): the on-demand scan to which its belongs
+* progress(int): the current progress
+
+Note: this event is not persistent
+
+### real-time protection
+
+* enable(boolean): is protection enabled?
+
+Note: only generated when protection changes
 
 ## event persistence
 
-sqlite?
+Events are made persistent in a sqlite database.
+
 
 ## event in rest api
 
