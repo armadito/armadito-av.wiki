@@ -1,6 +1,3 @@
-Source reorg (bis)
-==================
-
 Current directories
 -------------------
 
